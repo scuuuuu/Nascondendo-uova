@@ -22,21 +22,22 @@ namespace Nascondendo_uova
         public ColoriUova colore2 { get;set; }
         public CUovo()
         {
-            colore1 = GeneraColore();
+            colore1 = GeneraColore();//quando creo l'uovo mi genera i colori
             colore2 = GeneraColore();
         }
         public ColoriUova GeneraColore()
         {
-            return (ColoriUova)rnd.Next(0, 7);
+            return (ColoriUova)rnd.Next(0, 7);//da il colore random
         }
-        public void Ricolora(CUovo precedente)
+        public void Ricolora(CUovo precedente)//cambia i colori dell'uovo quando viene rimandato alla fabbrica
         {
-            colore1 = GeneraColoreDiverso(precedente.colore1, precedente.colore2);
+            colore1 = GeneraColoreDiverso(precedente.colore1, precedente.colore2);//genera dei colori diversi dal precedente
             colore2 = GeneraColoreDiverso(precedente.colore1, precedente.colore2);
         }
 
         private ColoriUova GeneraColoreDiverso(ColoriUova c1, ColoriUova c2)
         {
+            //continua a generare l'uovo finche non trova un colore diverso
             ColoriUova nuovo;
             do
             {

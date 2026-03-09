@@ -7,7 +7,6 @@ namespace Nascondendo_uova
         {
             CFabbrica fabbrica = new CFabbrica();
             CAnselmo anselmo = new CAnselmo(fabbrica, 10);
-
             Task fabb = fabbrica.InviaUova();
             Task anselm = anselmo.NascondiUova();
 
